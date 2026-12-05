@@ -1307,8 +1307,8 @@
     "max_drawdown_pct": 0.0,
     "open_trades": 0
   },
-  "last_run_utc": "2026-12-05T07:58:55.636540+00:00",
+  "last_run_utc": "2026-12-05T08:03:41.386157+00:00",
   "latest_observation_utc": "2026-12-04T23:00:00+00:00",
-  "candles_1h": 4521,
+  "candles_1h": 4522,
   "candles_1d": 189
 }
