@@ -4389,10 +4389,23 @@
       "momentum_6h": 0.01253729319229735,
       "locked_entry": false,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2026-12-10T09:00:00+00:00",
+      "signal_candle_close_ms": 1796893200000,
+      "price": 1454.01,
+      "signal": "WAIT",
+      "confidence": 60,
+      "quality_score": 63,
+      "risk_reward": 7.79,
+      "volume_ratio": 0.8708984245852407,
+      "momentum_6h": -0.01901240731620102,
+      "locked_entry": false,
+      "status": "NO_TRADE"
     }
   ],
-  "latest_signal_utc": "2026-12-09T20:00:00+00:00",
-  "last_run_utc": "2026-12-09T20:35:20.061281+00:00",
+  "latest_signal_utc": "2026-12-10T09:00:00+00:00",
+  "last_run_utc": "2026-12-10T09:22:43.789041+00:00",
   "candles_1h_completed": 999,
   "summary": {
     "closed_trades": 0,
@@ -4407,51 +4420,51 @@
     "rolling_windows": 900,
     "signal_counts": {
       "WAIT": 866,
-      "volume_gt_1_5": 194,
+      "volume_gt_1_5": 191,
       "SELL WATCH": 34
     },
     "gate_counts": {
-      "bullish_trend": 242,
-      "rsi_below_65": 756,
+      "rsi_below_65": 752,
       "risk_reward_at_least_1": 900,
-      "quality_at_least_65": 302,
-      "volume_at_least_1_2": 264,
-      "momentum_gate_pass": 676,
+      "momentum_gate_pass": 671,
       "within_1_5pct_of_100h_support": 279,
+      "quality_at_least_65": 298,
+      "volume_at_least_1_2": 259,
+      "bullish_trend": 242,
       "inside_0_5pct_entry_zone": 113
     },
     "support_lookback_variants": {
       "12": {
-        "WAIT": 856,
-        "BUY SETUP": 3,
-        "STRONG BUY": 7,
-        "locked_entry": 6,
-        "SELL WATCH": 34
+        "WAIT": 858,
+        "BUY SETUP": 2,
+        "SELL WATCH": 34,
+        "STRONG BUY": 6,
+        "locked_entry": 5
       },
       "16": {
-        "WAIT": 858,
-        "STRONG BUY": 6,
-        "locked_entry": 5,
+        "WAIT": 859,
         "BUY SETUP": 2,
-        "SELL WATCH": 34
+        "SELL WATCH": 34,
+        "STRONG BUY": 5,
+        "locked_entry": 4
       },
       "20": {
-        "WAIT": 860,
-        "STRONG BUY": 6,
-        "locked_entry": 4,
-        "SELL WATCH": 34
+        "WAIT": 861,
+        "SELL WATCH": 34,
+        "STRONG BUY": 5,
+        "locked_entry": 3
       },
       "24": {
-        "WAIT": 863,
-        "STRONG BUY": 3,
-        "locked_entry": 2,
-        "SELL WATCH": 34
+        "WAIT": 864,
+        "SELL WATCH": 34,
+        "STRONG BUY": 2,
+        "locked_entry": 1
       },
       "32": {
-        "WAIT": 864,
-        "STRONG BUY": 2,
-        "locked_entry": 2,
-        "SELL WATCH": 34
+        "WAIT": 865,
+        "SELL WATCH": 34,
+        "STRONG BUY": 1,
+        "locked_entry": 1
       },
       "48": {
         "WAIT": 866,
@@ -4469,27 +4482,16 @@
     "12": {
       "support_lookback": 12,
       "horizon_hours": 24,
-      "trade_count": 5,
+      "trade_count": 4,
       "wins": 0,
-      "losses": 5,
+      "losses": 4,
       "breakeven": 0,
       "win_rate_pct": 0.0,
-      "average_net_return_pct": -1.516,
+      "average_net_return_pct": -1.57,
       "profit_factor": 0.0,
-      "compounded_net_return_pct": -7.354,
-      "max_drawdown_pct": 7.354,
+      "compounded_net_return_pct": -6.134,
+      "max_drawdown_pct": 6.134,
       "trades": [
-        {
-          "entry_time_utc": "2026-11-02T16:00:00+00:00",
-          "exit_time_utc": "2026-11-02T18:00:00+00:00",
-          "entry_price": 2269.5,
-          "exit_price": 2246.805,
-          "stop": 2246.805,
-          "target": 2369.44,
-          "exit_reason": "STOP",
-          "gross_return_pct": -1.0,
-          "net_return_pct": -1.3
-        },
         {
           "entry_time_utc": "2026-11-26T16:00:00+00:00",
           "exit_time_utc": "2026-11-27T15:00:00+00:00",
@@ -4541,27 +4543,16 @@
     "16": {
       "support_lookback": 16,
       "horizon_hours": 24,
-      "trade_count": 5,
+      "trade_count": 4,
       "wins": 0,
-      "losses": 5,
+      "losses": 4,
       "breakeven": 0,
       "win_rate_pct": 0.0,
-      "average_net_return_pct": -1.5314,
+      "average_net_return_pct": -1.5893,
       "profit_factor": 0.0,
-      "compounded_net_return_pct": -7.427,
-      "max_drawdown_pct": 7.427,
+      "compounded_net_return_pct": -6.208,
+      "max_drawdown_pct": 6.208,
       "trades": [
-        {
-          "entry_time_utc": "2026-11-02T16:00:00+00:00",
-          "exit_time_utc": "2026-11-02T18:00:00+00:00",
-          "entry_price": 2269.5,
-          "exit_price": 2246.805,
-          "stop": 2246.805,
-          "target": 2369.44,
-          "exit_reason": "STOP",
-          "gross_return_pct": -1.0,
-          "net_return_pct": -1.3
-        },
         {
           "entry_time_utc": "2026-11-26T16:00:00+00:00",
           "exit_time_utc": "2026-11-27T15:00:00+00:00",
@@ -4613,27 +4604,16 @@
     "20": {
       "support_lookback": 20,
       "horizon_hours": 24,
-      "trade_count": 4,
-      "wins": 1,
+      "trade_count": 3,
+      "wins": 0,
       "losses": 3,
       "breakeven": 0,
-      "win_rate_pct": 25.0,
-      "average_net_return_pct": -0.894,
-      "profit_factor": 0.227,
-      "compounded_net_return_pct": -3.553,
+      "win_rate_pct": 0.0,
+      "average_net_return_pct": -1.5413,
+      "profit_factor": 0.0,
+      "compounded_net_return_pct": -4.554,
       "max_drawdown_pct": 4.554,
       "trades": [
-        {
-          "entry_time_utc": "2026-11-02T16:00:00+00:00",
-          "exit_time_utc": "2026-11-03T16:00:00+00:00",
-          "entry_price": 2269.5,
-          "exit_price": 2300.09,
-          "stop": 2235.8556,
-          "target": 2369.44,
-          "exit_reason": "TIME",
-          "gross_return_pct": 1.3479,
-          "net_return_pct": 1.0479
-        },
         {
           "entry_time_utc": "2026-11-26T16:00:00+00:00",
           "exit_time_utc": "2026-11-27T15:00:00+00:00",
@@ -4674,27 +4654,16 @@
     "24": {
       "support_lookback": 24,
       "horizon_hours": 24,
-      "trade_count": 2,
-      "wins": 1,
+      "trade_count": 1,
+      "wins": 0,
       "losses": 1,
       "breakeven": 0,
-      "win_rate_pct": 50.0,
-      "average_net_return_pct": -0.3184,
-      "profit_factor": 0.622,
-      "compounded_net_return_pct": -0.654,
+      "win_rate_pct": 0.0,
+      "average_net_return_pct": -1.6847,
+      "profit_factor": 0.0,
+      "compounded_net_return_pct": -1.685,
       "max_drawdown_pct": 1.685,
       "trades": [
-        {
-          "entry_time_utc": "2026-11-02T16:00:00+00:00",
-          "exit_time_utc": "2026-11-03T16:00:00+00:00",
-          "entry_price": 2269.5,
-          "exit_price": 2300.09,
-          "stop": 2235.8556,
-          "target": 2369.44,
-          "exit_reason": "TIME",
-          "gross_return_pct": 1.3479,
-          "net_return_pct": 1.0479
-        },
         {
           "entry_time_utc": "2026-12-02T16:00:00+00:00",
           "exit_time_utc": "2026-12-03T00:00:00+00:00",
@@ -4713,27 +4682,16 @@
     "32": {
       "support_lookback": 32,
       "horizon_hours": 24,
-      "trade_count": 2,
-      "wins": 1,
+      "trade_count": 1,
+      "wins": 0,
       "losses": 1,
       "breakeven": 0,
-      "win_rate_pct": 50.0,
-      "average_net_return_pct": -0.3184,
-      "profit_factor": 0.622,
-      "compounded_net_return_pct": -0.654,
+      "win_rate_pct": 0.0,
+      "average_net_return_pct": -1.6847,
+      "profit_factor": 0.0,
+      "compounded_net_return_pct": -1.685,
       "max_drawdown_pct": 1.685,
       "trades": [
-        {
-          "entry_time_utc": "2026-11-02T16:00:00+00:00",
-          "exit_time_utc": "2026-11-03T16:00:00+00:00",
-          "entry_price": 2269.5,
-          "exit_price": 2300.09,
-          "stop": 2235.8556,
-          "target": 2369.44,
-          "exit_reason": "TIME",
-          "gross_return_pct": 1.3479,
-          "net_return_pct": 1.0479
-        },
         {
           "entry_time_utc": "2026-12-02T16:00:00+00:00",
           "exit_time_utc": "2026-12-03T00:00:00+00:00",
