@@ -4402,10 +4402,23 @@
       "momentum_6h": -0.01901240731620102,
       "locked_entry": false,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2026-12-11T03:00:00+00:00",
+      "signal_candle_close_ms": 1796958000000,
+      "price": 1448.35,
+      "signal": "WAIT",
+      "confidence": 50,
+      "quality_score": 50,
+      "risk_reward": 6.51,
+      "volume_ratio": 1.3399044767780466,
+      "momentum_6h": -0.010615551714951432,
+      "locked_entry": false,
+      "status": "NO_TRADE"
     }
   ],
-  "latest_signal_utc": "2026-12-10T09:00:00+00:00",
-  "last_run_utc": "2026-12-10T09:22:43.789041+00:00",
+  "latest_signal_utc": "2026-12-11T03:00:00+00:00",
+  "last_run_utc": "2026-12-11T03:14:53.017950+00:00",
   "candles_1h_completed": 999,
   "summary": {
     "closed_trades": 0,
@@ -4420,51 +4433,51 @@
     "rolling_windows": 900,
     "signal_counts": {
       "WAIT": 866,
-      "volume_gt_1_5": 191,
+      "volume_gt_1_5": 197,
       "SELL WATCH": 34
     },
     "gate_counts": {
-      "rsi_below_65": 752,
+      "bullish_trend": 255,
       "risk_reward_at_least_1": 900,
-      "momentum_gate_pass": 671,
-      "within_1_5pct_of_100h_support": 279,
-      "quality_at_least_65": 298,
-      "volume_at_least_1_2": 259,
-      "bullish_trend": 242,
+      "volume_at_least_1_2": 269,
+      "momentum_gate_pass": 667,
+      "quality_at_least_65": 305,
+      "rsi_below_65": 756,
+      "within_1_5pct_of_100h_support": 276,
       "inside_0_5pct_entry_zone": 113
     },
     "support_lookback_variants": {
       "12": {
-        "WAIT": 858,
+        "WAIT": 855,
         "BUY SETUP": 2,
         "SELL WATCH": 34,
-        "STRONG BUY": 6,
-        "locked_entry": 5
+        "STRONG BUY": 9,
+        "locked_entry": 7
       },
       "16": {
-        "WAIT": 859,
+        "WAIT": 857,
         "BUY SETUP": 2,
         "SELL WATCH": 34,
-        "STRONG BUY": 5,
-        "locked_entry": 4
+        "STRONG BUY": 7,
+        "locked_entry": 6
       },
       "20": {
-        "WAIT": 861,
+        "WAIT": 859,
         "SELL WATCH": 34,
-        "STRONG BUY": 5,
-        "locked_entry": 3
+        "STRONG BUY": 7,
+        "locked_entry": 5
       },
       "24": {
+        "WAIT": 862,
+        "SELL WATCH": 34,
+        "STRONG BUY": 4,
+        "locked_entry": 3
+      },
+      "32": {
         "WAIT": 864,
         "SELL WATCH": 34,
         "STRONG BUY": 2,
-        "locked_entry": 1
-      },
-      "32": {
-        "WAIT": 865,
-        "SELL WATCH": 34,
-        "STRONG BUY": 1,
-        "locked_entry": 1
+        "locked_entry": 2
       },
       "48": {
         "WAIT": 866,
