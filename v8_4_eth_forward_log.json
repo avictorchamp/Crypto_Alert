@@ -4428,10 +4428,23 @@
       "momentum_6h": -0.0012465805602687174,
       "locked_entry": false,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2026-12-12T10:00:00+00:00",
+      "signal_candle_close_ms": 1797069600000,
+      "price": 1462.99,
+      "signal": "SELL WATCH",
+      "confidence": 25,
+      "quality_score": 25,
+      "risk_reward": 6.51,
+      "volume_ratio": 0.7562746285874347,
+      "momentum_6h": 0.0036014652818747717,
+      "locked_entry": false,
+      "status": "NO_TRADE"
     }
   ],
-  "latest_signal_utc": "2026-12-11T20:00:00+00:00",
-  "last_run_utc": "2026-12-11T20:41:27.073304+00:00",
+  "latest_signal_utc": "2026-12-12T10:00:00+00:00",
+  "last_run_utc": "2026-12-12T10:57:35.472609+00:00",
   "candles_1h_completed": 999,
   "summary": {
     "closed_trades": 0,
@@ -4445,60 +4458,60 @@
   "historical_signal_diagnostics": {
     "rolling_windows": 900,
     "signal_counts": {
-      "WAIT": 866,
-      "volume_gt_1_5": 194,
-      "SELL WATCH": 34
+      "WAIT": 862,
+      "volume_gt_1_5": 190,
+      "SELL WATCH": 38
     },
     "gate_counts": {
-      "bullish_trend": 238,
-      "rsi_below_65": 764,
+      "bullish_trend": 224,
       "risk_reward_at_least_1": 900,
-      "quality_at_least_65": 295,
-      "volume_at_least_1_2": 265,
       "momentum_gate_pass": 665,
+      "rsi_below_65": 767,
+      "quality_at_least_65": 293,
+      "volume_at_least_1_2": 260,
       "within_1_5pct_of_100h_support": 274,
       "inside_0_5pct_entry_zone": 112
     },
     "support_lookback_variants": {
       "12": {
-        "WAIT": 856,
-        "SELL WATCH": 34,
+        "WAIT": 852,
+        "SELL WATCH": 38,
         "STRONG BUY": 9,
         "locked_entry": 7,
         "BUY SETUP": 1
       },
       "16": {
-        "WAIT": 858,
-        "SELL WATCH": 34,
+        "WAIT": 854,
+        "SELL WATCH": 38,
         "STRONG BUY": 7,
         "locked_entry": 6,
         "BUY SETUP": 1
       },
       "20": {
-        "WAIT": 859,
-        "SELL WATCH": 34,
+        "WAIT": 855,
+        "SELL WATCH": 38,
         "STRONG BUY": 7,
         "locked_entry": 5
       },
       "24": {
-        "WAIT": 862,
-        "SELL WATCH": 34,
+        "WAIT": 858,
+        "SELL WATCH": 38,
         "STRONG BUY": 4,
         "locked_entry": 3
       },
       "32": {
-        "WAIT": 864,
-        "SELL WATCH": 34,
+        "WAIT": 860,
+        "SELL WATCH": 38,
         "STRONG BUY": 2,
         "locked_entry": 2
       },
       "48": {
-        "WAIT": 866,
-        "SELL WATCH": 34
+        "WAIT": 862,
+        "SELL WATCH": 38
       },
       "72": {
-        "WAIT": 866,
-        "SELL WATCH": 34
+        "WAIT": 862,
+        "SELL WATCH": 38
       }
     },
     "method": "Production rules compared with candidate support lookbacks of 12/16/20/24/32/48/72 completed candles; resistance remains the 100-candle high",
@@ -4752,15 +4765,15 @@
     "32": {
       "support_lookback": 32,
       "horizon_hours": 24,
-      "trade_count": 1,
+      "trade_count": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "breakeven": 0,
       "win_rate_pct": 0.0,
-      "average_net_return_pct": -1.6847,
+      "average_net_return_pct": -1.7157,
       "profit_factor": 0.0,
-      "compounded_net_return_pct": -1.685,
-      "max_drawdown_pct": 1.685,
+      "compounded_net_return_pct": -3.402,
+      "max_drawdown_pct": 3.402,
       "trades": [
         {
           "entry_time_utc": "2026-12-02T16:00:00+00:00",
@@ -4772,6 +4785,17 @@
           "exit_reason": "STOP",
           "gross_return_pct": -1.3847,
           "net_return_pct": -1.6847
+        },
+        {
+          "entry_time_utc": "2026-12-10T22:00:00+00:00",
+          "exit_time_utc": "2026-12-11T00:00:00+00:00",
+          "entry_price": 1460.6,
+          "exit_price": 1439.4699,
+          "stop": 1439.4699,
+          "target": 1527.21,
+          "exit_reason": "STOP",
+          "gross_return_pct": -1.4467,
+          "net_return_pct": -1.7467
         }
       ],
       "cost_assumption": "round-trip fee + slippage = 2 * (0.10% + 0.05%)",
