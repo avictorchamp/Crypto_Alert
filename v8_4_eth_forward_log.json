@@ -4623,10 +4623,23 @@
       "momentum_6h": -0.0033179195596596545,
       "locked_entry": false,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2026-12-18T19:00:00+00:00",
+      "signal_candle_close_ms": 1797620400000,
+      "price": 1501.33,
+      "signal": "WAIT",
+      "confidence": 50,
+      "quality_score": 50,
+      "risk_reward": 11.28,
+      "volume_ratio": 0.7902076867555095,
+      "momentum_6h": 0.048890907185524135,
+      "locked_entry": false,
+      "status": "NO_TRADE"
     }
   ],
-  "latest_signal_utc": "2026-12-18T14:00:00+00:00",
-  "last_run_utc": "2026-12-18T14:53:12.892832+00:00",
+  "latest_signal_utc": "2026-12-18T19:00:00+00:00",
+  "last_run_utc": "2026-12-18T19:39:21.453476+00:00",
   "candles_1h_completed": 999,
   "summary": {
     "closed_trades": 0,
@@ -4640,60 +4653,60 @@
   "historical_signal_diagnostics": {
     "rolling_windows": 900,
     "signal_counts": {
-      "WAIT": 855,
-      "SELL WATCH": 45,
-      "volume_gt_1_5": 191
+      "SELL WATCH": 44,
+      "WAIT": 856,
+      "volume_gt_1_5": 192
     },
     "gate_counts": {
-      "rsi_below_65": 745,
       "risk_reward_at_least_1": 900,
       "momentum_gate_pass": 659,
-      "volume_at_least_1_2": 277,
+      "rsi_below_65": 743,
+      "volume_at_least_1_2": 280,
       "within_1_5pct_of_100h_support": 183,
       "inside_0_5pct_entry_zone": 67,
-      "quality_at_least_65": 260,
-      "bullish_trend": 280
+      "quality_at_least_65": 261,
+      "bullish_trend": 285
     },
     "support_lookback_variants": {
       "12": {
-        "WAIT": 838,
-        "SELL WATCH": 45,
+        "SELL WATCH": 44,
+        "WAIT": 839,
         "STRONG BUY": 16,
         "locked_entry": 10,
         "BUY SETUP": 1
       },
       "16": {
-        "WAIT": 840,
-        "SELL WATCH": 45,
+        "SELL WATCH": 44,
+        "WAIT": 841,
         "STRONG BUY": 14,
         "locked_entry": 9,
         "BUY SETUP": 1
       },
       "20": {
-        "WAIT": 843,
-        "SELL WATCH": 45,
+        "SELL WATCH": 44,
+        "WAIT": 844,
         "STRONG BUY": 12,
         "locked_entry": 7
       },
       "24": {
-        "WAIT": 848,
-        "SELL WATCH": 45,
+        "SELL WATCH": 44,
+        "WAIT": 849,
         "STRONG BUY": 7,
         "locked_entry": 4
       },
       "32": {
-        "WAIT": 853,
-        "SELL WATCH": 45,
+        "SELL WATCH": 44,
+        "WAIT": 854,
         "STRONG BUY": 2,
         "locked_entry": 2
       },
       "48": {
-        "WAIT": 855,
-        "SELL WATCH": 45
+        "SELL WATCH": 44,
+        "WAIT": 856
       },
       "72": {
-        "WAIT": 855,
-        "SELL WATCH": 45
+        "SELL WATCH": 44,
+        "WAIT": 856
       }
     },
     "method": "Production rules compared with candidate support lookbacks of 12/16/20/24/32/48/72 completed candles; resistance remains the 100-candle high",
