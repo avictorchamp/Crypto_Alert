@@ -4610,10 +4610,23 @@
       "momentum_6h": -0.012893706216559164,
       "locked_entry": false,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2026-12-18T14:00:00+00:00",
+      "signal_candle_close_ms": 1797602400000,
+      "price": 1426.87,
+      "signal": "WAIT",
+      "confidence": 60,
+      "quality_score": 70,
+      "risk_reward": 10.77,
+      "volume_ratio": 1.3238815082525914,
+      "momentum_6h": -0.0033179195596596545,
+      "locked_entry": false,
+      "status": "NO_TRADE"
     }
   ],
-  "latest_signal_utc": "2026-12-18T08:00:00+00:00",
-  "last_run_utc": "2026-12-18T08:00:14.959300+00:00",
+  "latest_signal_utc": "2026-12-18T14:00:00+00:00",
+  "last_run_utc": "2026-12-18T14:53:12.892832+00:00",
   "candles_1h_completed": 999,
   "summary": {
     "closed_trades": 0,
@@ -4634,38 +4647,38 @@
     "gate_counts": {
       "rsi_below_65": 745,
       "risk_reward_at_least_1": 900,
-      "momentum_gate_pass": 658,
-      "within_1_5pct_of_100h_support": 185,
-      "volume_at_least_1_2": 275,
+      "momentum_gate_pass": 659,
+      "volume_at_least_1_2": 277,
+      "within_1_5pct_of_100h_support": 183,
       "inside_0_5pct_entry_zone": 67,
-      "quality_at_least_65": 258,
-      "bullish_trend": 274
+      "quality_at_least_65": 260,
+      "bullish_trend": 280
     },
     "support_lookback_variants": {
       "12": {
-        "WAIT": 839,
+        "WAIT": 838,
         "SELL WATCH": 45,
-        "STRONG BUY": 15,
+        "STRONG BUY": 16,
         "locked_entry": 10,
         "BUY SETUP": 1
       },
       "16": {
-        "WAIT": 841,
+        "WAIT": 840,
         "SELL WATCH": 45,
-        "STRONG BUY": 13,
+        "STRONG BUY": 14,
         "locked_entry": 9,
         "BUY SETUP": 1
       },
       "20": {
-        "WAIT": 844,
+        "WAIT": 843,
         "SELL WATCH": 45,
-        "STRONG BUY": 11,
+        "STRONG BUY": 12,
         "locked_entry": 7
       },
       "24": {
-        "WAIT": 849,
+        "WAIT": 848,
         "SELL WATCH": 45,
-        "STRONG BUY": 6,
+        "STRONG BUY": 7,
         "locked_entry": 4
       },
       "32": {
