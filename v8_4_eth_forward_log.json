@@ -4792,10 +4792,23 @@
       "momentum_6h": -0.009885737136414052,
       "locked_entry": false,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2026-12-21T14:00:00+00:00",
+      "signal_candle_close_ms": 1797861600000,
+      "price": 1492.33,
+      "signal": "WAIT",
+      "confidence": 43,
+      "quality_score": 43,
+      "risk_reward": 8.4,
+      "volume_ratio": 1.2374565342139638,
+      "momentum_6h": -0.020652316576978635,
+      "locked_entry": false,
+      "status": "NO_TRADE"
     }
   ],
-  "latest_signal_utc": "2026-12-21T05:00:00+00:00",
-  "last_run_utc": "2026-12-21T05:15:28.355237+00:00",
+  "latest_signal_utc": "2026-12-21T14:00:00+00:00",
+  "last_run_utc": "2026-12-21T14:54:08.388660+00:00",
   "candles_1h_completed": 999,
   "summary": {
     "closed_trades": 0,
@@ -4814,13 +4827,13 @@
       "SELL WATCH": 43
     },
     "gate_counts": {
-      "within_1_5pct_of_100h_support": 156,
-      "rsi_below_65": 725,
-      "risk_reward_at_least_1": 900,
-      "quality_at_least_65": 273,
-      "momentum_gate_pass": 664,
+      "within_1_5pct_of_100h_support": 150,
       "inside_0_5pct_entry_zone": 54,
-      "volume_at_least_1_2": 273,
+      "rsi_below_65": 726,
+      "risk_reward_at_least_1": 900,
+      "quality_at_least_65": 268,
+      "volume_at_least_1_2": 275,
+      "momentum_gate_pass": 661,
       "bullish_trend": 343
     },
     "support_lookback_variants": {
@@ -5207,14 +5220,14 @@
     "32": {
       "support_lookback": 32,
       "horizon_hours": 24,
-      "trade_count": 2,
-      "wins": 0,
+      "trade_count": 3,
+      "wins": 1,
       "losses": 2,
       "breakeven": 0,
-      "win_rate_pct": 0.0,
-      "average_net_return_pct": -1.7157,
-      "profit_factor": 0.0,
-      "compounded_net_return_pct": -3.402,
+      "win_rate_pct": 33.33,
+      "average_net_return_pct": -0.6944,
+      "profit_factor": 0.393,
+      "compounded_net_return_pct": -2.1,
       "max_drawdown_pct": 3.402,
       "trades": [
         {
@@ -5238,6 +5251,17 @@
           "exit_reason": "STOP",
           "gross_return_pct": -1.4467,
           "net_return_pct": -1.7467
+        },
+        {
+          "entry_time_utc": "2026-12-20T10:00:00+00:00",
+          "exit_time_utc": "2026-12-20T14:00:00+00:00",
+          "entry_price": 1550.12,
+          "exit_price": 1575.67,
+          "stop": 1528.3026,
+          "target": 1575.67,
+          "exit_reason": "TARGET",
+          "gross_return_pct": 1.6483,
+          "net_return_pct": 1.3483
         }
       ],
       "cost_assumption": "round-trip fee + slippage = 2 * (0.10% + 0.05%)",
