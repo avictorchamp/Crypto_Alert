@@ -4883,10 +4883,23 @@
       "momentum_6h": -0.0032116062609969243,
       "locked_entry": false,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2026-12-23T14:00:00+00:00",
+      "signal_candle_close_ms": 1798034400000,
+      "price": 1508.84,
+      "signal": "WAIT",
+      "confidence": 60,
+      "quality_score": 63,
+      "risk_reward": 6.23,
+      "volume_ratio": 0.7532852411323427,
+      "momentum_6h": -0.012739561999856042,
+      "locked_entry": false,
+      "status": "NO_TRADE"
     }
   ],
-  "latest_signal_utc": "2026-12-23T07:00:00+00:00",
-  "last_run_utc": "2026-12-23T07:03:57.703532+00:00",
+  "latest_signal_utc": "2026-12-23T14:00:00+00:00",
+  "last_run_utc": "2026-12-23T14:48:32.219689+00:00",
   "candles_1h_completed": 999,
   "summary": {
     "closed_trades": 0,
@@ -4901,18 +4914,18 @@
     "rolling_windows": 900,
     "signal_counts": {
       "WAIT": 854,
-      "volume_gt_1_5": 184,
+      "volume_gt_1_5": 183,
       "SELL WATCH": 46
     },
     "gate_counts": {
-      "rsi_below_65": 721,
+      "rsi_below_65": 720,
       "risk_reward_at_least_1": 900,
+      "volume_at_least_1_2": 277,
       "momentum_gate_pass": 670,
-      "volume_at_least_1_2": 279,
       "within_1_5pct_of_100h_support": 128,
-      "quality_at_least_65": 254,
+      "quality_at_least_65": 255,
       "inside_0_5pct_entry_zone": 41,
-      "bullish_trend": 351
+      "bullish_trend": 358
     },
     "support_lookback_variants": {
       "12": {
