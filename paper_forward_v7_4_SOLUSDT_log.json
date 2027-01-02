@@ -1644,6 +1644,19 @@
       "ema20": 60.408057566131234,
       "ema50": 60.193266121071815,
       "status": "NO_TRADE"
+    },
+    {
+      "signal_time_utc": "2027-01-01T23:00:00+00:00",
+      "signal_candle_close_ms": 1798844400000,
+      "signal": false,
+      "price": 58.66,
+      "regime": "BEAR",
+      "rsi": 27.839643652561307,
+      "volume_ratio": 2.0237907177812087,
+      "risk_reward": 3.9890896692806255,
+      "ema20": 60.10548602152868,
+      "ema50": 60.24317078542985,
+      "status": "NO_TRADE"
     }
   ],
   "production_changed": false,
@@ -1658,8 +1671,8 @@
     "max_drawdown_pct": 0.0,
     "open_trades": 0
   },
-  "last_run_utc": "2027-01-01T07:16:58.413241+00:00",
-  "latest_observation_utc": "2026-12-31T23:00:00+00:00",
-  "candles_1h": 5169,
-  "candles_1d": 216
+  "last_run_utc": "2027-01-02T06:49:07.945986+00:00",
+  "latest_observation_utc": "2027-01-01T23:00:00+00:00",
+  "candles_1h": 5192,
+  "candles_1d": 217
 }
